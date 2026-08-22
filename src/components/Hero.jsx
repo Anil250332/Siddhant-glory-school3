@@ -6,7 +6,7 @@ const heroImages = [
     '/Siddharth-Sxhool.jpg',
     '/images/hero2.png',
     '/images/hero1.jpg',
-    '/images/rps_hero2.png',
+    '/images/sgs_hero2.png',
 ];
 
 const stats = [

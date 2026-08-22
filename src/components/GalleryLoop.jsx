@@ -3,13 +3,13 @@ import { motion } from 'framer-motion';
 import { Image } from 'lucide-react';
 
 const images = [
-    "./images/rising_building_real.jpg",
+    "./images/sgs_building_real.jpg",
     "./images/hero2.png",
     "./images/hero1.jpg",
-    "./images/rps_about.png",
-    "./images/rps_primary1.png",
-    "./images/rps_middle1.png",
-    "./images/rps_secondary1.png",
+    "./images/sgs_about.png",
+    "./images/sgs_primary1.png",
+    "./images/sgs_middle1.png",
+    "./images/sgs_secondary1.png",
     "https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=800&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?q=80&w=800&auto=format&fit=crop",
     "https://images.unsplash.com/photo-1587280501635-68a0e82cd5ff?q=80&w=800&auto=format&fit=crop"

@@ -49,8 +49,8 @@ const courses = [
         duration: "Full-Time CBSE Curriculum",
         description: "A nurturing and child-centric primary curriculum focused on building strong foundational skills in reading, writing, mathematics, sciences, and primary languages, alongside art and physical activities.",
         images: [
-            "./images/rps_primary1.png",
-            "./images/rps_hero2.png"
+            "./images/sgs_primary1.png",
+            "./images/sgs_hero2.png"
         ]
     },
     {
@@ -59,8 +59,8 @@ const courses = [
         duration: "Full-Time CBSE Curriculum",
         description: "Designed to bridge foundational skills with analytical thinking, introducing physics, chemistry, biology, computer applications, and secondary languages.",
         images: [
-            "./images/rps_middle1.png",
-            "./images/rps_about.png"
+            "./images/sgs_middle1.png",
+            "./images/sgs_about.png"
         ]
     },
     {
@@ -69,8 +69,8 @@ const courses = [
         duration: "CBSE Board Syllabus",
         description: "Focuses on rigorous board examination preparation, advanced laboratory work, creative projects, and critical analysis to pave the way for academic excellence.",
         images: [
-            "./images/rps_secondary1.png",
-            "./images/rps_about.png"
+            "./images/sgs_secondary1.png",
+            "./images/sgs_about.png"
         ]
     },
     {
@@ -80,7 +80,7 @@ const courses = [
         description: "A specialized stream offering physics, chemistry, mathematics, biology, and informatics practices, supported by state-of-the-art laboratory experiments and competitive entrance exam prep.",
         images: [
             "https://images.unsplash.com/photo-1562774053-701939374585?q=80&w=800&auto=format&fit=crop",
-            "./images/rps_about.png"
+            "./images/sgs_about.png"
         ]
     },
     
